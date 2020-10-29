@@ -1,9 +1,10 @@
+The Controller for Basic Map
 ```d
 ref BasicMapController BasicMap()
 ```
-
-
+```d
 class BasicMapController
+```
 
 ## Party Key
 The plan for this is to allow party mod to override then and allow for the swapping of markers from client markers to party markers
@@ -17,13 +18,13 @@ The plan for this is to allow party mod to override then and allow for the swapp
 	void RegisterGroup(string id, ref BasicMapGroupMetaData metaData, ref BasicMapMarkerFactory factory)
 ```	
 	
-
-
+### GetMarkers
+Return the markers for a specified group
 ```d
 	ref array<ref BasicMapMarker> GetMarkers(string id)
 ```	
 
-## Ad
+## Add Markers
 ```d		
 	void AddMarker(string groupId, ref BasicMapMarker marker)
 ```	
