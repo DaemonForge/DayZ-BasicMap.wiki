@@ -79,7 +79,7 @@ Welcome to the BasicMap wiki!
         "Pos": [ 3703.5, 404.712, 5985.11 ], // Markers position X, Y, Z
         "Icon": "BasicMap\\gui\\images\\marker.paa", // File location for the markers
         "Is3DMarker": 1, // 1 Enabled/0 Disabled If enabled will allow players to see the marker in 3d/on their HUD
-        "Colour": [ 212, 138, 251 ], the markers Colour R, G, B
+        "Colour": [ 212, 138, 251 ], // the markers Colour R, G, B
         "Alpha": 240, //This it the alpha (0-255) it is how transparent the marker is
         "HideOnPanel": 0,  // 1 Enabled/0 Disabled If enabled will hide the marker from the side panel
         "HideOnMap": 0, // 1 Enabled/0 Disabled If enabled will hide the marker on the map (AKA if Is3DMarker Enabled will be a 3d only marker)
@@ -105,6 +105,34 @@ Welcome to the BasicMap wiki!
         "HideOnMap": 0,
         "MaxRenderDistance": 55,
         "MinRenderDistance": -1
+    }
+]
+```
+## Server Circle Markers(Optional Config) [ServerCircleMarkers.json]
+```js
+[
+    {
+        "Name": "KUMYRNA SAMPLE",
+        "Pos": [
+            8345.6103515625,
+            292.302001953125,
+            5985.93017578125
+        ],
+        "Icon": "BasicMap\\gui\\images\\marker.paa",
+        "Is3DMarker": 0,
+        "Colour": [
+            212,
+            138,
+            251
+        ],
+        "Alpha": 180,
+	"Radius": 220,
+	"ShowCenterMarker": 0,
+	"HideIntersects": 1,
+	"HideOnPanel": 0,
+        "HideOnMap": 0,
+        "MaxRenderDistance": -1.0,
+        "MinRenderDistance": -1.0
     }
 ]
 ```
