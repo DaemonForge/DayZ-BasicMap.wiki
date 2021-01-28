@@ -70,7 +70,7 @@ Welcome to the BasicMap wiki!
 }
 ```
 
-## Server Settings [ServerSettings.json]
+## Server Markers Settings [ServerMarkers.json]
 
 ```js
 [
@@ -88,18 +88,10 @@ Welcome to the BasicMap wiki!
     },
     {
         "Name": "Weapon Trader",
-        "Pos": [
-            3708.71,
-            404.853,
-            5974.79
-        ],
+        "Pos": [ 3708.71, 404.853, 5974.79 ],
         "Icon": "BasicMap\\gui\\images\\guns.paa",
         "Is3DMarker": 1,
-        "Colour": [
-            212,
-            138,
-            251
-        ],
+        "Colour": [ 212, 138, 251 ],
         "Alpha": 240,
         "HideOnPanel": 0,
         "HideOnMap": 0,
@@ -111,24 +103,16 @@ Welcome to the BasicMap wiki!
 ## Server Circle Markers(Optional Config) [ServerCircleMarkers.json]
 ```js
 [
-    {
+    {  //See above ServerMarkers.json for other parts of this just see Radius, ShowCenterMarker, HideIntersects 
         "Name": "KUMYRNA SAMPLE",
-        "Pos": [
-            8345.6103515625,
-            292.302001953125,
-            5985.93017578125
-        ],
+	"Radius": 220,  // This is the Radius of the circle
+	"ShowCenterMarker": 0, // 1 Enabled/0 Disabled if enabled this will show the center icon/name
+	"HideIntersects": 1, // 1 Enabled/0 Disabled  if enabled will hide all the intercecting circle dots
+        "Pos": [ 8345.6, 292.3, 5985.9 ],
         "Icon": "BasicMap\\gui\\images\\marker.paa",
         "Is3DMarker": 0,
-        "Colour": [
-            212,
-            138,
-            251
-        ],
+        "Colour": [ 212, 138, 251 ],
         "Alpha": 180,
-	"Radius": 220,
-	"ShowCenterMarker": 0,
-	"HideIntersects": 1,
 	"HideOnPanel": 0,
         "HideOnMap": 0,
         "MaxRenderDistance": -1.0,
